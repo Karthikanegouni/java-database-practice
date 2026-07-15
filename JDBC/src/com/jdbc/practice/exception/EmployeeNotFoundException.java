@@ -1,4 +1,4 @@
-package com.java.practice.exception;
+package com.jdbc.practice.exception;
 
 public class EmployeeNotFoundException extends Exception {
 
